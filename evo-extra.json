@@ -1,0 +1,9 @@
+{
+  "name": "MoveToWishList",
+  "type": "plugin",
+  "name_in_evo": "MoveToWishList",
+  "category": "For users",
+  "description": "Addon for UserWishList to move items between multiple wishlists",
+  "author": "Nicola1971",
+  "image": "assets/snippets/MoveToWishList/thumb.webp"
+}
